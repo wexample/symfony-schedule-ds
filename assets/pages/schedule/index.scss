@@ -1,6 +1,4 @@
-// The schedule screen: a card of tasks, a card of their latest runs.
-@use '@wexample/symfony-design-system/css/shapes/block';
-@use '@wexample/symfony-design-system/css/shapes/stack';
+// The schedule screen: the tasks, then their latest runs.
 @use '@wexample/symfony-design-system/components/marker/marker';
 @use '@wexample/symfony-design-system/components/date-display/date-display';
 @use '@wexample/symfony-design-system/components/data-table/data-table';
