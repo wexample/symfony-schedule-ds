@@ -1,0 +1,80 @@
+{%- extends '@front/layouts/private/layout.html.twig' -%}
+
+{%- set page_show_title = true -%}
+
+{%- macro status(run, common) -%}
+    {%- set tones = { running: 'running', succeeded: 'success', failed: 'error' } -%}
+    {{ marker(tones[run.status.value], (common ~ 'status.' ~ run.status.value) | trans, { compact: true }) }}
+{%- endmacro -%}
+
+{%- macro duration(run, common) -%}
+    {%- if run.durationMs is not null -%}
+        {{- run.durationMs < 1000
+            ? (common ~ 'duration_ms') | trans({ '%value%': run.durationMs })
+            : (common ~ 'duration_s') | trans({ '%value%': (run.durationMs / 1000) | number_format(1) }) -}}
+    {%- endif -%}
+{%- endmacro -%}
+
+{%- macro task(label) -%}
+    <span class="text-strong">{{ label | split('\\') | last | split('::') | last }}</span>
+    <span class="schedule--key text-secondary"><code>{{ label }}</code></span>
+{%- endmacro -%}
+
+{#- Each recurring task, its cadence, its next run and how its last one went;
+    then the latest runs of every task, the last started first. -#}
+{%- block page_body -%}
+    {%- import _self as schedule -%}
+    {%- set common = 'WexampleSymfonyScheduleDsBundle.common.schedule::' -%}
+
+    <section class="block block--card">
+        <div class="block--body stack--vertical">
+            <h2>{{ '@page::tasks.title' | trans }}</h2>
+
+            {%- set rows = [] -%}
+            {%- for task in tasks -%}
+                {%- set rows = rows | merge([{
+                    task: schedule.task(task.label),
+                    trigger: task.trigger | e,
+                    next_run: task.nextRunAt ? date_display(task.nextRunAt, 'date_time_short') : '',
+                    last_run: task.lastRun ? date_display(task.lastRun.startedAt, 'date_time_short') : ((common ~ 'never') | trans),
+                    status: task.lastRun ? schedule.status(task.lastRun, common) : '',
+                    duration: task.lastRun ? schedule.duration(task.lastRun, common) : '',
+                }]) -%}
+            {%- endfor -%}
+
+            {{ data_table([
+                { key: 'task', label: '@page::tasks.column.task' | trans, cell: 'html' },
+                { key: 'trigger', label: '@page::tasks.column.trigger' | trans, cell: 'html', class: 'table--cell--nowrap' },
+                { key: 'next_run', label: '@page::tasks.column.next_run' | trans, cell: 'html', class: 'table--cell--nowrap' },
+                { key: 'last_run', label: '@page::tasks.column.last_run' | trans, cell: 'html', class: 'table--cell--nowrap' },
+                { key: 'status', label: '@page::tasks.column.status' | trans, cell: 'html', class: 'table--cell--nowrap' },
+                { key: 'duration', label: '@page::tasks.column.duration' | trans, cell: 'html', class: 'table--cell--nowrap' },
+            ], rows, { empty_label: '@page::tasks.empty' | trans, hover: true }) }}
+        </div>
+    </section>
+
+    <section class="block block--card">
+        <div class="block--body stack--vertical">
+            <h2>{{ '@page::runs.title' | trans }}</h2>
+
+            {%- set rows = [] -%}
+            {%- for run in runs -%}
+                {%- set rows = rows | merge([{
+                    started: date_display(run.startedAt, 'date_time_short'),
+                    task: schedule.task(labels[run.scheduleName ~ ':' ~ run.taskId] ?? run.label),
+                    status: schedule.status(run, common),
+                    duration: schedule.duration(run, common),
+                    error: run.error | e,
+                }]) -%}
+            {%- endfor -%}
+
+            {{ data_table([
+                { key: 'started', label: '@page::runs.column.started' | trans, cell: 'html', class: 'table--cell--nowrap' },
+                { key: 'task', label: '@page::runs.column.task' | trans, cell: 'html' },
+                { key: 'status', label: '@page::runs.column.status' | trans, cell: 'html', class: 'table--cell--nowrap' },
+                { key: 'duration', label: '@page::runs.column.duration' | trans, cell: 'html', class: 'table--cell--nowrap' },
+                { key: 'error', label: '@page::runs.column.error' | trans, cell: 'html', secondary: true },
+            ], rows, { empty_label: '@page::runs.empty' | trans, hover: true }) }}
+        </div>
+    </section>
+{%- endblock -%}

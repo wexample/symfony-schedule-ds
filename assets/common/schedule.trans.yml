@@ -1,0 +1,16 @@
+en:
+  status:
+    running: Running
+    succeeded: Succeeded
+    failed: Failed
+  never: Never
+  duration_ms: '%value% ms'
+  duration_s: '%value% s'
+fr:
+  status:
+    running: En cours
+    succeeded: Réussie
+    failed: Échouée
+  never: Jamais
+  duration_ms: '%value% ms'
+  duration_s: '%value% s'

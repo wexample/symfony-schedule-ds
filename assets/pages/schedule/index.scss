@@ -1,0 +1,11 @@
+// The schedule screen: a card of tasks, a card of their latest runs.
+@use '@wexample/symfony-design-system/css/shapes/block';
+@use '@wexample/symfony-design-system/css/shapes/stack';
+@use '@wexample/symfony-design-system/components/marker/marker';
+@use '@wexample/symfony-design-system/components/date-display/date-display';
+@use '@wexample/symfony-design-system/components/data-table/data-table';
+
+// What the task is called in the code, under its short name.
+.schedule--key {
+  display: block;
+}

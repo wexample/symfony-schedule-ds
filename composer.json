@@ -7,5 +7,33 @@
     "psr-4": {
       "Wexample\\SymfonyScheduleDs\\": "src/"
     }
+  },
+  "description": "The screens of symfony-schedule: the recurring tasks, their next run, their last runs",
+  "authors": [
+    {
+      "name": "weeger",
+      "email": "romain.weeger@wexample.com"
+    }
+  ],
+  "require": {
+    "php": ">=8.5",
+    "wexample/symfony-design-system": ">=54.0.0",
+    "wexample/symfony-helpers": ">=19.3.0",
+    "wexample/symfony-loader": ">=30.0.0",
+    "wexample/symfony-schedule": ">=1.0.1"
+  },
+  "repositories": [
+    {
+      "type": "path",
+      "url": "../*",
+      "options": {
+        "symlink": true
+      }
+    }
+  ],
+  "extra": {
+    "install": {
+      "bundle_env": "all"
+    }
   }
 }

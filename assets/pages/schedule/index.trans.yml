@@ -1,0 +1,44 @@
+en:
+  page_title: Scheduled tasks
+  page_icon: ph:bold/clock-clockwise
+  tasks:
+    title: Tasks
+    empty: No recurring task.
+    column:
+      task: Task
+      trigger: Runs
+      next_run: Next run
+      last_run: Last run
+      status: Status
+      duration: Duration
+  runs:
+    title: Latest runs
+    empty: No run yet.
+    column:
+      started: Started
+      task: Task
+      status: Status
+      duration: Duration
+      error: Error
+fr:
+  page_title: Tâches planifiées
+  page_icon: ph:bold/clock-clockwise
+  tasks:
+    title: Tâches
+    empty: Aucune tâche récurrente.
+    column:
+      task: Tâche
+      trigger: Cadence
+      next_run: Prochain passage
+      last_run: Dernier passage
+      status: Statut
+      duration: Durée
+  runs:
+    title: Derniers passages
+    empty: Aucun passage pour l'instant.
+    column:
+      started: Début
+      task: Tâche
+      status: Statut
+      duration: Durée
+      error: Erreur
