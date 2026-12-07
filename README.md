@@ -1,6 +1,6 @@
 # symfony-schedule-ds
 
-Version: 2.0.0
+Version: 2.0.1
 
 The screens of symfony-schedule: the recurring tasks, their next run, their last runs
 
