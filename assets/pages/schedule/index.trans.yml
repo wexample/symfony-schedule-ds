@@ -42,3 +42,486 @@ fr:
       status: Statut
       duration: Durée
       error: Erreur
+
+zh:
+  page_title: 计划任务
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: 任务
+    empty: 没有定期任务。
+    column:
+      task: 任务
+      trigger: 频率
+      next_run: 下次运行
+      last_run: 上次运行
+      status: 状态
+      duration: 持续时间
+  runs:
+    title: 最近运行
+    empty: 目前没有运行。
+    column:
+      started: 开始
+      task: 任务
+      status: 状态
+      duration: 持续时间
+      error: 错误
+
+ar:
+  page_title: 'المهام المجدولة'
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: المهام
+    empty: 'لا توجد مهام متكررة.'
+    column:
+      task: المهمة
+      trigger: التردد
+      next_run: 'التنفيذ التالي'
+      last_run: 'آخر تنفيذ'
+      status: الحالة
+      duration: المدة
+  runs:
+    title: 'آخر عمليات التنفيذ'
+    empty: 'لا توجد عمليات تنفيذ حتى الآن.'
+    column:
+      started: البداية
+      task: المهمة
+      status: الحالة
+      duration: المدة
+      error: خطأ
+
+hi:
+  page_title: 'अनुसूचित कार्य'
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: कार्य
+    empty: 'कोई आवर्ती कार्य नहीं।'
+    column:
+      task: कार्य
+      trigger: लय
+      next_run: 'अगली बार'
+      last_run: 'अंतिम बार'
+      status: स्थिति
+      duration: अवधि
+  runs:
+    title: 'अंतिम बार'
+    empty: 'अभी तक कोई बार नहीं।'
+    column:
+      started: शुरुआत
+      task: कार्य
+      status: स्थिति
+      duration: अवधि
+      error: त्रुटि
+
+he:
+  page_title: 'משימות מתוכננות'
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: משימות
+    empty: 'אין משימות חוזרות.'
+    column:
+      task: משימה
+      trigger: תדירות
+      next_run: 'הפעלה הבאה'
+      last_run: 'הפעלה אחרונה'
+      status: סטטוס
+      duration: משך
+  runs:
+    title: 'הפעלות האחרונות'
+    empty: 'אין הפעלות כרגע.'
+    column:
+      started: התחלה
+      task: משימה
+      status: סטטוס
+      duration: משך
+      error: שגיאה
+
+fa:
+  page_title: 'کارهای برنامه‌ریزی‌شده'
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: کارها
+    empty: 'هیچ کار تکراری وجود ندارد.'
+    column:
+      task: کار
+      trigger: زمان‌بندی
+      next_run: 'اجرای بعدی'
+      last_run: 'آخرین اجرا'
+      status: وضعیت
+      duration: 'مدت زمان'
+  runs:
+    title: 'آخرین اجراها'
+    empty: 'در حال حاضر هیچ اجرایی وجود ندارد.'
+    column:
+      started: شروع
+      task: کار
+      status: وضعیت
+      duration: 'مدت زمان'
+      error: خطا
+
+ur:
+  page_title: 'منظور شدہ کام'
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: کام
+    empty: 'کوئی باقاعدہ کام نہیں ہے۔'
+    column:
+      task: کام
+      trigger: رفتار
+      next_run: 'اگلی بار'
+      last_run: 'آخری بار'
+      status: حالت
+      duration: مدت
+  runs:
+    title: 'آخری بار'
+    empty: 'اب تک کوئی بار نہیں ہے۔'
+    column:
+      started: شروع
+      task: کام
+      status: حالت
+      duration: مدت
+      error: غلطی
+
+ja:
+  page_title: スケジュールされたタスク
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: タスク
+    empty: 繰り返しタスクはありません。
+    column:
+      task: タスク
+      trigger: 間隔
+      next_run: 次回実行
+      last_run: 前回実行
+      status: ステータス
+      duration: 期間
+  runs:
+    title: 最近の実行
+    empty: 現在実行はありません。
+    column:
+      started: 開始
+      task: タスク
+      status: ステータス
+      duration: 期間
+      error: エラー
+
+ko:
+  page_title: '예약된 작업'
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: 작업
+    empty: '반복 작업이 없습니다.'
+    column:
+      task: 작업
+      trigger: 주기
+      next_run: '다음 실행'
+      last_run: '마지막 실행'
+      status: 상태
+      duration: '소요 시간'
+  runs:
+    title: '최근 실행'
+    empty: '현재 실행이 없습니다.'
+    column:
+      started: 시작
+      task: 작업
+      status: 상태
+      duration: '소요 시간'
+      error: 오류
+
+bn:
+  page_title: 'নির্ধারিত কাজসমূহ'
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: কাজসমূহ
+    empty: 'কোনও পুনরাবৃত্ত কাজ নেই।'
+    column:
+      task: কাজ
+      trigger: নিয়মিততা
+      next_run: 'পরবর্তী চলাচল'
+      last_run: 'শেষের চলাচল'
+      status: স্থিতি
+      duration: কাল
+  runs:
+    title: 'শেষের চলাচল'
+    empty: 'এখন পর্যন্ত কোনও চলাচল নেই।'
+    column:
+      started: শুরু
+      task: কাজ
+      status: স্থিতি
+      duration: কাল
+      error: ত্রুটি
+
+th:
+  page_title: งานที่วางแผนไว้
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: งาน
+    empty: ไม่มีงานซ้ำ
+    column:
+      task: งาน
+      trigger: ความถี่
+      next_run: รอบถัดไป
+      last_run: รอบล่าสุด
+      status: สถานะ
+      duration: ระยะเวลา
+  runs:
+    title: รอบล่าสุด
+    empty: ยังไม่มีการรอบใดๆ
+    column:
+      started: เริ่มต้น
+      task: งาน
+      status: สถานะ
+      duration: ระยะเวลา
+      error: ข้อผิดพลาด
+
+de:
+  page_title: 'Geplante Aufgaben'
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: Aufgaben
+    empty: 'Keine wiederkehrenden Aufgaben.'
+    column:
+      task: Aufgabe
+      trigger: Frequenz
+      next_run: 'Nächste Ausführung'
+      last_run: 'Letzte Ausführung'
+      status: Status
+      duration: Dauer
+  runs:
+    title: 'Letzte Ausführungen'
+    empty: 'Momentan keine Ausführungen.'
+    column:
+      started: Beginn
+      task: Aufgabe
+      status: Status
+      duration: Dauer
+      error: Fehler
+
+fi:
+  page_title: 'Aikataulutetut tehtävät'
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: Tehtävät
+    empty: 'Ei toistuvia tehtäviä.'
+    column:
+      task: Tehtävä
+      trigger: Tahti
+      next_run: 'Seuraava suoritusaika'
+      last_run: 'Viimeisin suoritusaika'
+      status: Tila
+      duration: Kesto
+  runs:
+    title: 'Viimeisimmät suoritukset'
+    empty: 'Ei suorituksia toistaiseksi.'
+    column:
+      started: Aloitusaika
+      task: Tehtävä
+      status: Tila
+      duration: Kesto
+      error: Virhe
+
+ru:
+  page_title: 'Запланированные задачи'
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: Задачи
+    empty: 'Нет повторяющихся задач.'
+    column:
+      task: Задача
+      trigger: Частота
+      next_run: 'Следующий запуск'
+      last_run: 'Последний запуск'
+      status: Статус
+      duration: Длительность
+  runs:
+    title: 'Последние запуски'
+    empty: 'Пока нет запусков.'
+    column:
+      started: Начало
+      task: Задача
+      status: Статус
+      duration: Длительность
+      error: Ошибка
+
+pl:
+  page_title: 'Zadania zaplanowane'
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: Zadania
+    empty: 'Brak zadań cyklicznych.'
+    column:
+      task: Zadanie
+      trigger: Częstotliwość
+      next_run: 'Następne uruchomienie'
+      last_run: 'Ostatnie uruchomienie'
+      status: Status
+      duration: 'Czas trwania'
+  runs:
+    title: 'Ostatnie uruchomienia'
+    empty: 'Brak uruchomień jak na razie.'
+    column:
+      started: Rozpoczęcie
+      task: Zadanie
+      status: Status
+      duration: 'Czas trwania'
+      error: Błąd
+
+es:
+  page_title: 'Tareas programadas'
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: Tareas
+    empty: 'No hay tareas recurrentes.'
+    column:
+      task: Tarea
+      trigger: Frecuencia
+      next_run: 'Próxima ejecución'
+      last_run: 'Última ejecución'
+      status: Estado
+      duration: Duración
+  runs:
+    title: 'Últimas ejecuciones'
+    empty: 'No hay ejecuciones por el momento.'
+    column:
+      started: Inicio
+      task: Tarea
+      status: Estado
+      duration: Duración
+      error: Error
+
+it:
+  page_title: 'Attività pianificate'
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: Attività
+    empty: 'Nessuna attività ricorrente.'
+    column:
+      task: Attività
+      trigger: Frequenza
+      next_run: 'Prossimo passaggio'
+      last_run: 'Ultimo passaggio'
+      status: Stato
+      duration: Durata
+  runs:
+    title: 'Ultimi passaggi'
+    empty: 'Nessun passaggio per il momento.'
+    column:
+      started: Inizio
+      task: Attività
+      status: Stato
+      duration: Durata
+      error: Errore
+
+pt_BR:
+  page_title: 'Tarefas agendadas'
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: Tarefas
+    empty: 'Nenhuma tarefa recorrente.'
+    column:
+      task: Tarefa
+      trigger: Frequência
+      next_run: 'Próxima execução'
+      last_run: 'Última execução'
+      status: Status
+      duration: Duração
+  runs:
+    title: 'Últimas execuções'
+    empty: 'Nenhuma execução por enquanto.'
+    column:
+      started: Início
+      task: Tarefa
+      status: Status
+      duration: Duração
+      error: Erro
+
+tr:
+  page_title: 'Planlanmış Görevler'
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: Görevler
+    empty: 'Hiçbir tekrarlayan görev yok.'
+    column:
+      task: Görev
+      trigger: Periyot
+      next_run: 'Sonraki çalıştırma'
+      last_run: 'Son çalıştırma'
+      status: Durum
+      duration: Süre
+  runs:
+    title: 'Son Çalıştırmalar'
+    empty: 'Şu anda hiç çalıştırma yok.'
+    column:
+      started: Başlangıç
+      task: Görev
+      status: Durum
+      duration: Süre
+      error: Hata
+
+vi:
+  page_title: 'Công việc đã lên lịch'
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: 'Công việc'
+    empty: 'Không có công việc định kỳ.'
+    column:
+      task: 'Công việc'
+      trigger: 'Chu kỳ'
+      next_run: 'Lần chạy tiếp theo'
+      last_run: 'Lần chạy cuối'
+      status: 'Trạng thái'
+      duration: 'Thời gian'
+  runs:
+    title: 'Các lần chạy gần đây'
+    empty: 'Chưa có lần chạy nào.'
+    column:
+      started: 'Bắt đầu'
+      task: 'Công việc'
+      status: 'Trạng thái'
+      duration: 'Thời gian'
+      error: Lỗi
+
+id:
+  page_title: 'Tugas yang Dijadwalkan'
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: Tugas
+    empty: 'Tidak ada tugas berulang.'
+    column:
+      task: Tugas
+      trigger: Frekuensi
+      next_run: 'Jadwal berikutnya'
+      last_run: 'Jadwal terakhir'
+      status: Status
+      duration: Durasi
+  runs:
+    title: 'Jadwal Terakhir'
+    empty: 'Belum ada jadwal.'
+    column:
+      started: Mulai
+      task: Tugas
+      status: Status
+      duration: Durasi
+      error: Kesalahan
+
+nl:
+  page_title: 'Geplande taken'
+  page_icon: 'ph:bold/clock-clockwise'
+  tasks:
+    title: Taken
+    empty: 'Geen terugkerende taken.'
+    column:
+      task: Taak
+      trigger: Frequentie
+      next_run: 'Volgende uitvoering'
+      last_run: 'Laatste uitvoering'
+      status: Status
+      duration: Duur
+  runs:
+    title: 'Laatste uitvoeringen'
+    empty: 'Geen uitvoeringen tot nu toe.'
+    column:
+      started: Begin
+      task: Taak
+      status: Status
+      duration: Duur
+      error: Fout

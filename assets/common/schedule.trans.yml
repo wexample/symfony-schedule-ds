@@ -14,3 +14,192 @@ fr:
   never: Jamais
   duration_ms: '%value% ms'
   duration_s: '%value% s'
+
+zh:
+  status:
+    running: 运行中
+    succeeded: 成功
+    failed: 失败
+  never: 从不
+  duration_ms: '%value% 毫秒'
+  duration_s: '%value% 秒'
+
+ar:
+  status:
+    running: جاري
+    succeeded: ناجحة
+    failed: فاشلة
+  never: أبداً
+  duration_ms: '%value% مللي ثانية'
+  duration_s: '%value% ثانية'
+
+hi:
+  status:
+    running: 'चल रहा है'
+    succeeded: सफल
+    failed: असफल
+  never: 'कभी नहीं'
+  duration_ms: '%value% मिलीसेकंड'
+  duration_s: '%value% सेकंड'
+
+he:
+  status:
+    running: ריצה
+    succeeded: הצלחה
+    failed: כישלון
+  never: 'לעולם לא'
+  duration_ms: '%value% מ״ש'
+  duration_s: '%value% ש'
+
+fa:
+  status:
+    running: 'در حال اجرا'
+    succeeded: موفق
+    failed: 'شکست خورده'
+  never: هرگز
+  duration_ms: '%value% میلی ثانیه'
+  duration_s: '%value% ثانیه'
+
+ur:
+  status:
+    running: 'چل رہا ہے'
+    succeeded: کامیاب
+    failed: ناکام
+  never: 'کبھی نہیں'
+  duration_ms: '%value% ملی سیکنڈ'
+  duration_s: '%value% سیکنڈ'
+
+ja:
+  status:
+    running: 実行中
+    succeeded: 成功
+    failed: 失敗
+  never: 決して
+  duration_ms: '%value% ミリ秒'
+  duration_s: '%value% 秒'
+
+ko:
+  status:
+    running: '진행 중'
+    succeeded: 성공
+    failed: 실패
+  never: 절대
+  duration_ms: '%value% ms'
+  duration_s: '%value% s'
+
+bn:
+  status:
+    running: চলমান
+    succeeded: সফল
+    failed: ব্যর্থ
+  never: কখনোই
+  duration_ms: '%value% মি.স.'
+  duration_s: '%value% স.'
+
+th:
+  status:
+    running: กำลังดำเนินการ
+    succeeded: สำเร็จ
+    failed: 'ล échouée'
+  never: ไม่เคย
+  duration_ms: '%value% มิลลิวินาที'
+  duration_s: '%value% วินาที'
+
+de:
+  status:
+    running: Läuft
+    succeeded: Erfolgreich
+    failed: Fehlgeschlagen
+  never: Nie
+  duration_ms: '%value% ms'
+  duration_s: '%value% s'
+
+fi:
+  status:
+    running: Käynnissä
+    succeeded: Onnistunut
+    failed: 'Epät onnistunut'
+  never: 'Ei koskaan'
+  duration_ms: '%value% ms'
+  duration_s: '%value% s'
+
+ru:
+  status:
+    running: 'В процессе'
+    succeeded: Успешно
+    failed: 'Не удалось'
+  never: Никогда
+  duration_ms: '%value% мс'
+  duration_s: '%value% с'
+
+pl:
+  status:
+    running: 'W trakcie'
+    succeeded: 'Zakończona sukcesem'
+    failed: Niepowodzenie
+  never: Nigdy
+  duration_ms: '%value% ms'
+  duration_s: '%value% s'
+
+es:
+  status:
+    running: 'En ejecución'
+    succeeded: Exitosa
+    failed: Fallida
+  never: Nunca
+  duration_ms: '%value% ms'
+  duration_s: '%value% s'
+
+it:
+  status:
+    running: 'In corso'
+    succeeded: Riuscita
+    failed: Fallita
+  never: Mai
+  duration_ms: '%value% ms'
+  duration_s: '%value% s'
+
+pt_BR:
+  status:
+    running: 'Em andamento'
+    succeeded: Concluída
+    failed: Falhou
+  never: Nunca
+  duration_ms: '%value% ms'
+  duration_s: '%value% s'
+
+tr:
+  status:
+    running: 'Devam ediyor'
+    succeeded: Başarılı
+    failed: Başarısız
+  never: Asla
+  duration_ms: '%value% ms'
+  duration_s: '%value% s'
+
+vi:
+  status:
+    running: 'Đang chạy'
+    succeeded: 'Thành công'
+    failed: 'Thất bại'
+  never: 'Không bao giờ'
+  duration_ms: '%value% ms'
+  duration_s: '%value% s'
+
+id:
+  status:
+    running: 'Sedang berlangsung'
+    succeeded: Berhasil
+    failed: Gagal
+  never: 'Tidak pernah'
+  duration_ms: '%value% ms'
+  duration_s: '%value% s'
+
+nl:
+  status:
+    running: Bezig
+    succeeded: Geslaagd
+    failed: Mislukt
+  never: Nooit
+  duration_ms: '%value% ms'
+  duration_s: '%value% s'
