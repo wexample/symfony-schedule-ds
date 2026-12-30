@@ -19,7 +19,7 @@ en:
       task: Task
       status: Status
       duration: Duration
-      error: Error
+      outcome: Outcome
 fr:
   page_title: Tâches planifiées
   page_icon: ph:bold/clock-clockwise
@@ -41,7 +41,7 @@ fr:
       task: Tâche
       status: Statut
       duration: Durée
-      error: Erreur
+      outcome: Résultat
 
 zh:
   page_title: 计划任务
@@ -64,7 +64,7 @@ zh:
       task: 任务
       status: 状态
       duration: 持续时间
-      error: 错误
+      outcome: 结果
 
 ar:
   page_title: 'المهام المجدولة'
@@ -87,7 +87,7 @@ ar:
       task: المهمة
       status: الحالة
       duration: المدة
-      error: خطأ
+      outcome: النتيجة
 
 hi:
   page_title: 'अनुसूचित कार्य'
@@ -110,7 +110,7 @@ hi:
       task: कार्य
       status: स्थिति
       duration: अवधि
-      error: त्रुटि
+      outcome: परिणाम
 
 he:
   page_title: 'משימות מתוכננות'
@@ -133,7 +133,7 @@ he:
       task: משימה
       status: סטטוס
       duration: משך
-      error: שגיאה
+      outcome: תוצאה
 
 fa:
   page_title: 'کارهای برنامه‌ریزی‌شده'
@@ -156,7 +156,7 @@ fa:
       task: کار
       status: وضعیت
       duration: 'مدت زمان'
-      error: خطا
+      outcome: نتیجه
 
 ur:
   page_title: 'منظور شدہ کام'
@@ -179,7 +179,7 @@ ur:
       task: کام
       status: حالت
       duration: مدت
-      error: غلطی
+      outcome: نتیجہ
 
 ja:
   page_title: スケジュールされたタスク
@@ -202,7 +202,7 @@ ja:
       task: タスク
       status: ステータス
       duration: 期間
-      error: エラー
+      outcome: 結果
 
 ko:
   page_title: '예약된 작업'
@@ -225,7 +225,7 @@ ko:
       task: 작업
       status: 상태
       duration: '소요 시간'
-      error: 오류
+      outcome: 결과
 
 bn:
   page_title: 'নির্ধারিত কাজসমূহ'
@@ -248,7 +248,7 @@ bn:
       task: কাজ
       status: স্থিতি
       duration: কাল
-      error: ত্রুটি
+      outcome: ফলাফল
 
 th:
   page_title: งานที่วางแผนไว้
@@ -271,7 +271,7 @@ th:
       task: งาน
       status: สถานะ
       duration: ระยะเวลา
-      error: ข้อผิดพลาด
+      outcome: ผลลัพธ์
 
 de:
   page_title: 'Geplante Aufgaben'
@@ -294,7 +294,7 @@ de:
       task: Aufgabe
       status: Status
       duration: Dauer
-      error: Fehler
+      outcome: Ergebnis
 
 fi:
   page_title: 'Aikataulutetut tehtävät'
@@ -317,7 +317,7 @@ fi:
       task: Tehtävä
       status: Tila
       duration: Kesto
-      error: Virhe
+      outcome: Tulos
 
 ru:
   page_title: 'Запланированные задачи'
@@ -340,7 +340,7 @@ ru:
       task: Задача
       status: Статус
       duration: Длительность
-      error: Ошибка
+      outcome: Результат
 
 pl:
   page_title: 'Zadania zaplanowane'
@@ -363,7 +363,7 @@ pl:
       task: Zadanie
       status: Status
       duration: 'Czas trwania'
-      error: Błąd
+      outcome: Wynik
 
 es:
   page_title: 'Tareas programadas'
@@ -386,7 +386,7 @@ es:
       task: Tarea
       status: Estado
       duration: Duración
-      error: Error
+      outcome: Resultado
 
 it:
   page_title: 'Attività pianificate'
@@ -409,7 +409,7 @@ it:
       task: Attività
       status: Stato
       duration: Durata
-      error: Errore
+      outcome: Risultato
 
 pt_BR:
   page_title: 'Tarefas agendadas'
@@ -432,7 +432,7 @@ pt_BR:
       task: Tarefa
       status: Status
       duration: Duração
-      error: Erro
+      outcome: Resultado
 
 tr:
   page_title: 'Planlanmış Görevler'
@@ -455,7 +455,7 @@ tr:
       task: Görev
       status: Durum
       duration: Süre
-      error: Hata
+      outcome: Sonuç
 
 vi:
   page_title: 'Công việc đã lên lịch'
@@ -478,7 +478,7 @@ vi:
       task: 'Công việc'
       status: 'Trạng thái'
       duration: 'Thời gian'
-      error: Lỗi
+      outcome: 'Kết quả'
 
 id:
   page_title: 'Tugas yang Dijadwalkan'
@@ -501,7 +501,7 @@ id:
       task: Tugas
       status: Status
       duration: Durasi
-      error: Kesalahan
+      outcome: Hasil
 
 nl:
   page_title: 'Geplande taken'
@@ -524,4 +524,4 @@ nl:
       task: Taak
       status: Status
       duration: Duur
-      error: Fout
+      outcome: Resultaat

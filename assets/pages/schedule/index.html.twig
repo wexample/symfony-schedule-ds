@@ -21,7 +21,8 @@
 {%- endmacro -%}
 
 {#- Each recurring task, its cadence, its next run and how its last one went;
-    then the latest runs of every task, the last started first. -#}
+    then the latest runs of every task, the last started first, with what each
+    did — or why it failed. -#}
 {%- block page_body -%}
     {%- import _self as schedule -%}
     {%- set common = 'WexampleSymfonyScheduleDsBundle.common.schedule::' -%}
@@ -58,7 +59,7 @@
             task: schedule.task(labels[run.scheduleName ~ ':' ~ run.taskId] ?? run.label),
             status: schedule.status(run, common),
             duration: schedule.duration(run, common),
-            error: run.error | e,
+            outcome: (run.error ?? run.outcome) | e,
         }]) -%}
     {%- endfor -%}
 
@@ -67,6 +68,6 @@
         { key: 'task', label: '@page::runs.column.task' | trans, cell: 'html' },
         { key: 'status', label: '@page::runs.column.status' | trans, cell: 'html', class: 'table--cell--nowrap' },
         { key: 'duration', label: '@page::runs.column.duration' | trans, cell: 'html', class: 'table--cell--nowrap' },
-        { key: 'error', label: '@page::runs.column.error' | trans, cell: 'html', secondary: true },
+        { key: 'outcome', label: '@page::runs.column.outcome' | trans, cell: 'html', secondary: true },
     ], rows, { empty_label: '@page::runs.empty' | trans, hover: true }) }}
 {%- endblock -%}
