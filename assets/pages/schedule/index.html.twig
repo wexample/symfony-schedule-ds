@@ -59,7 +59,7 @@
             task: schedule.task(labels[run.scheduleName ~ ':' ~ run.taskId] ?? run.label),
             status: schedule.status(run, common),
             duration: schedule.duration(run, common),
-            outcome: (run.error ?? run.outcome) | e,
+            outcome: (run.error ?? run.outcome ?? '') | e,
         }]) -%}
     {%- endfor -%}
 
